@@ -14,7 +14,8 @@ public class OpportunityEventHandler {
                     OpportunityId__c = opp.Id,
                     Amount__c = opp.Amount,
                     StageName__c = opp.StageName,
-                    Time_Stamp__c = System.now()
+                    Time_Stamp__c = System.now(),
+                    Changed_By__c = UserInfo.getUserId()
                 ));
             }
         }
@@ -24,7 +25,8 @@ public class OpportunityEventHandler {
                 eventList.add(new Opportunity_CRUD__e(
                     Change_Type__c = 'DELETE',
                     OpportunityId__c = opp.Id,
-                    Time_Stamp__c = System.now()
+                    Time_Stamp__c = System.now(),
+                    Changed_By__c = UserInfo.getUserId()
                 ));
             }
         }

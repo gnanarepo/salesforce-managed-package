@@ -6,7 +6,7 @@
     <isNameField>false</isNameField>
     <isSortingDisabled>false</isSortingDisabled>
     <label>StageName</label>
-    <length>30</length>
+    <length>255</length>
     <required>false</required>
     <type>Text</type>
     <unique>false</unique>

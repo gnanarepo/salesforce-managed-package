@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ExternalClientApplication xmlns="http://soap.sforce.com/2006/04/metadata">
     <contactEmail>salesforcepartners@aviso.com</contactEmail>
+    <description>Configure Salesforce with Aviso</description>
     <distributionState>Packaged</distributionState>
+    <infoUrl>https://www.aviso.com/</infoUrl>
     <isProtected>false</isProtected>
-    <label>Aviso_Salesforce_Integration</label>
+    <label>Aviso Salesforce Integration</label>
     <orgScopedExternalApp>00Dbm00001DxGbp:Aviso_Salesforce_Integration</orgScopedExternalApp>
 </ExternalClientApplication>
