@@ -4,10 +4,6 @@
         <apexClass>OpportunityEventHandler</apexClass>
         <enabled>true</enabled>
     </classAccesses>
-    <classAccesses>
-        <apexClass>OpportunityEventHandlerTest</apexClass>
-        <enabled>true</enabled>
-    </classAccesses>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Aviso Permission Set</label>
     <objectPermissions>
