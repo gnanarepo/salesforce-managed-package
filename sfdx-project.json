@@ -11,7 +11,8 @@
   ],
   "packageAliases": {
     "Aviso salesforce integration": "0Hobm000000AP3ZCAW",
-    "Aviso salesforce integration@1.0.0-1": "04tbm00000185A1AAI"
+    "Aviso salesforce integration@1.0.0-1": "04tbm00000185A1AAI",
+    "Aviso salesforce integration@1.0.0-2": "04tbm00000186qrAAA"
   },
   "name": "Aviso",
   "namespace": "aviso_sfc",
