@@ -4,17 +4,20 @@
       "path": "force-app",
       "default": true,
       "package": "Aviso salesforce integration",
-      "versionName": "Improvements",
-      "versionNumber": "1.1.0.NEXT",
+      "versionName": "Next release",
+      "versionNumber": "1.2.0.NEXT",
       "ancestorVersion": "HIGHEST",
-      "versionDescription": "Aviso Salesforce integration: Opportunity change events and packaged External Client App"
+      "versionDescription": "Aviso Salesforce integration: Packaged External Client App"
     }
   ],
   "packageAliases": {
     "Aviso salesforce integration": "0Hobm000000AP3ZCAW",
     "Aviso salesforce integration@1.0.0-1": "04tbm00000185A1AAI",
     "Aviso salesforce integration@1.0.0-2": "04tbm00000186qrAAA",
-    "Aviso salesforce integration@1.1.0-1": "04tbm0000018Yn7AAE"
+    "Aviso salesforce integration@1.1.0-1": "04tbm0000018Yn7AAE",
+    "Aviso salesforce integration@1.1.0-2": "04tbm0000018YrxAAE",
+    "Aviso salesforce integration@1.1.0-3": "04tbm0000018Z3FAAU",
+    "Aviso salesforce integration@1.1.0-4": "04tbm0000018Z6TAAU"
   },
   "name": "Aviso",
   "namespace": "aviso_sfc",
