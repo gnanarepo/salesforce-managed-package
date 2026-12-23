@@ -4,8 +4,9 @@
       "path": "force-app",
       "default": true,
       "package": "Aviso salesforce integration",
-      "versionName": "Initial release",
-      "versionNumber": "1.0.0.NEXT",
+      "versionName": "Improvements",
+      "versionNumber": "1.1.0.NEXT",
+      "ancestorVersion": "HIGHEST",
       "versionDescription": "Aviso Salesforce integration: Opportunity change events and packaged External Client App"
     }
   ],
