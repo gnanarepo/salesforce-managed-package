@@ -4,24 +4,23 @@
       "path": "force-app",
       "default": true,
       "package": "Aviso salesforce integration",
-      "versionName": "OAuth Security Hardening",
-      "versionNumber": "1.2.0.NEXT"
+      "versionName": "Next release",
+      "versionNumber": "1.2.0.NEXT",
+      "ancestorVersion": "HIGHEST",
+      "versionDescription": "Aviso Salesforce integration: Packaged External Client App"
     }
   ],
   "packageAliases": {
-    "Aviso salesforce integration": "0HodN00000009krSAA",
-    "Aviso salesforce integration@1.0.0-1": "04tdN000000JH8PQAW",
-    "Aviso salesforce integration@1.1.0-1": "04tdN000000JHJhQAO",
-    "Aviso salesforce integration@1.1.0-2": "04tdN000000JJlJQAW",
-    "Aviso salesforce integration@1.1.0-3": "04tdN000000JJmvQAG",
-    "Aviso salesforce integration@1.1.0-4": "04tdN000000JJoXQAW",
-    "Aviso salesforce integration@1.1.0-5": "04tdN000000JJq9QAG",
-    "Aviso salesforce integration@1.1.0-6": "04tdN000000JKKnQAO",
-    "Aviso salesforce integration@1.1.0-7": "04tdN000000JKO1QAO",
-    "Aviso salesforce integration@1.2.0-2": "04tdN000000JYIvQAO"
+    "Aviso salesforce integration": "0Hobm000000AP3ZCAW",
+    "Aviso salesforce integration@1.0.0-1": "04tbm00000185A1AAI",
+    "Aviso salesforce integration@1.0.0-2": "04tbm00000186qrAAA",
+    "Aviso salesforce integration@1.1.0-1": "04tbm0000018Yn7AAE",
+    "Aviso salesforce integration@1.1.0-2": "04tbm0000018YrxAAE",
+    "Aviso salesforce integration@1.1.0-3": "04tbm0000018Z3FAAU",
+    "Aviso salesforce integration@1.1.0-4": "04tbm0000018Z6TAAU"
   },
   "name": "Aviso",
-  "namespace": "aviso_sf",
+  "namespace": "aviso_sfc",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "65.0"
 }

@@ -3,10 +3,8 @@
     <contactEmail>salesforcepartners@aviso.com</contactEmail>
     <description>Configure Salesforce with Aviso</description>
     <distributionState>Packaged</distributionState>
-    <iconUrl>https://aviso3.my.salesforce.com/servlet/servlet.ImageServer?id=015dN000005zLmF&amp;oid=00DdN00000qsqi1&amp;lastMod=1767423333000</iconUrl>
     <infoUrl>https://www.aviso.com/</infoUrl>
     <isProtected>false</isProtected>
     <label>Aviso Salesforce Integration</label>
-    <logoUrl>https://aviso3.my.salesforce.com/servlet/servlet.ImageServer?id=015dN000005zP53&amp;oid=00DdN00000qsqi1&amp;lastMod=1767423286000</logoUrl>
-    <orgScopedExternalApp>00DdN00000qsqi1:Aviso_Salesforce_Integration</orgScopedExternalApp>
+    <orgScopedExternalApp>00Dbm00001DxGbp:Aviso_Salesforce_Integration</orgScopedExternalApp>
 </ExternalClientApplication>

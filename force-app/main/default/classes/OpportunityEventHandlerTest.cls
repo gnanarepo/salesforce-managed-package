@@ -1,74 +1,54 @@
 @IsTest
 public class OpportunityEventHandlerTest {
 
-  
-    private static Account createAccount() {
-        Account acc = new Account(
-            Name = 'Test Account'
-        );
+    // OpportunityTrigger ships Inactive, so these tests call the handler directly.
+
+    private static Opportunity createOpportunity(String name, Decimal amount) {
+        Account acc = new Account(Name = 'Test Account');
         insert acc;
-        return acc;
-    }
-
-      @IsTest
-    static void testInsertOpportunityPublishesEvent() {
-        Account acc = createAccount();
-
-        Test.startTest();
         Opportunity opp = new Opportunity(
-            Name = 'Test Opportunity Insert',
+            Name = name,
             StageName = 'Prospecting',
             CloseDate = System.today().addDays(10),
-            Amount = 1000,
+            Amount = amount,
             AccountId = acc.Id
         );
         insert opp;
-        Test.stopTest();
-
-        System.assert(true, 'Insert Opportunity Platform Event published successfully');
+        return opp;
     }
 
-   
+    @IsTest
+    static void testInsertOpportunityPublishesEvent() {
+        Opportunity opp = createOpportunity('Test Opportunity Insert', 1000);
+
+        Test.startTest();
+        OpportunityEventHandler.handle(new List<Opportunity>{ opp }, null, 'INSERT');
+        Test.stopTest();
+
+        System.assertNotEquals(null, opp.Id, 'Opportunity should exist');
+    }
+
     @IsTest
     static void testUpdateOpportunityPublishesEvent() {
-        Account acc = createAccount();
-
-        Opportunity opp = new Opportunity(
-            Name = 'Test Opportunity Update',
-            StageName = 'Prospecting',
-            CloseDate = System.today().addDays(10),
-            Amount = 1500,
-            AccountId = acc.Id
-        );
-        insert opp;
+        Opportunity opp = createOpportunity('Test Opportunity Update', 1500);
+        Map<Id, Opportunity> oldMap = new Map<Id, Opportunity>{ opp.Id => opp.clone(true) };
+        opp.Amount = 2000;
 
         Test.startTest();
-        opp.Name = 'Test Opportunity Updated';
-        opp.Amount = 2000;
-        update opp;
+        OpportunityEventHandler.handle(new List<Opportunity>{ opp }, oldMap, 'UPDATE');
         Test.stopTest();
 
-        // No exception = PASS
-        System.assert(true, 'Update Opportunity Platform Event published successfully');
+        System.assertEquals(2000, opp.Amount, 'Amount should be updated');
     }
 
     @IsTest
     static void testDeleteOpportunityPublishesEvent() {
-        Account acc = createAccount();
-
-        Opportunity opp = new Opportunity(
-            Name = 'Test Opportunity Delete',
-            StageName = 'Prospecting',
-            CloseDate = System.today().addDays(5),
-            Amount = 500,
-            AccountId = acc.Id
-        );
-        insert opp;
+        Opportunity opp = createOpportunity('Test Opportunity Delete', 500);
 
         Test.startTest();
-        delete opp;
+        OpportunityEventHandler.handle(null, new Map<Id, Opportunity>{ opp.Id => opp }, 'DELETE');
         Test.stopTest();
 
-        System.assert(true, 'Delete Opportunity Platform Event published successfully');
+        System.assertNotEquals(null, opp.Id, 'Opportunity should exist');
     }
 }

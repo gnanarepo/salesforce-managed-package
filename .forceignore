@@ -10,3 +10,6 @@ package.xml
 
 # LWC Jest
 **/__tests__/**
+
+# External Client App global OAuth settings (consumer secret) - never commit
+**/extlClntAppGlobalOauthSets/**
